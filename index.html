@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <div class="main-layout">
+      <form id="order-form">
+        <h3>Создание заказа</h3>
+        <input type="text" placeholder="Адрес" name="address" required />
+        <input type="number" placeholder="Цена" name="price" required />
+        <input type="text" placeholder="Получатель" name="username" required />
+        <button type="submit" id="submitBtn">Создать</button>
+      </form>
+
+      <div class="buttons-container buttons-hidden" id="actionButtons">
+        <button id="buttonPaid" class="action-btn">Заказ оплачен</button>
+        <button id="buttonSent" class="action-btn">Заказ отправлен</button>
+        <button id="buttonGet" class="action-btn">Заказ получен</button>
+        <button id="buttonCancel" class="action-btn">Отмена заказа</button>
+        <button id="buttonError" class="action-btn">Ошибка обработки</button>
+      </div>
+    </div>
+
+    <div class="notifications-container" id="notificationsContainer"></div>
+  </body>
+  <script src="/scripts/script.js"></script>
+</html>
