@@ -44,10 +44,16 @@ function removeNotification(id, element) {
 const constructNotification = (title, text, type) => {
   // const id = Date.now() + Math.random(); // Уникальный ID
   const id = Math.floor(Math.random() * 1000_000_000_000_000); // Уникальный ID
-
   console.log(`OrderID: ${id}`);
+
+  // Формируем дату и время сообщения
+  const localDateTime = new Date();
+  console.log(`DATE1: ${localDateTime}`);
+  let dateTime = localDateTime.toLocaleString("de-DE", { hour12: false });
+
+  console.log(`DATE2: ${dateTime}`);
   // Сохраняем в массив
-  notificationsState.push({ id, title, text, type });
+  notificationsState.push({ id, title, text, dateTime, type });
 
   // Создаем DOM-элемент
   const notificationItem = document.createElement("div");
@@ -59,6 +65,7 @@ const constructNotification = (title, text, type) => {
     <div class="notification-data">
       <div class="notification-title">${title}</div>
       <div class="notification-text">${text}</div> 
+      <div class="notification-time">${dateTime}</div> 
     </div>
     <span class="material-symbols-rounded notification-close">close</span>
   `;

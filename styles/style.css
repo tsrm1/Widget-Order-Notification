@@ -135,6 +135,10 @@
   font-size: 13px;
 }
 
+.notification-time {
+  font-size: 12px;
+  color: black;
+}
 .notification-close {
   color: white;
   cursor: pointer;
